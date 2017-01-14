@@ -11,7 +11,7 @@ This is a friendly guide on everything you need to know to get Minds installed o
 
 VirtualBox lets you emulate the server environment of Minds and Vagrant makes it easy for developers to run VirtualBox and make sure it is configured for Minds.
 
-Then update `/etc/hosts` on Linux or Mac and `%SystemRoot%\system32\drivers\etc\hosts` by adding
+Then update `/etc/hosts` on Linux or Mac and on Windows `%SystemRoot%\system32\drivers\etc\hosts` by adding
 
 ```
 10.54.0.111 dev.minds.io
