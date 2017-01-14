@@ -76,3 +76,5 @@ If that worked, you should be good to go now! Try posting statuses and stuff.
 Now you should be able to edit the code in the Minds folders and see the changes (you'll probably have to re-run the gulp commands though)! Let us know what awesomeness you build!
 
 Again, if you have any problems, just let us know! :)
+
+Last thing you should be aware of - sometimes using an Ad Blocker in the browser causes Minds to not load correctly. So if you are getting weird UI issues just temporarily disable any ad blockers while you develop.
