@@ -78,3 +78,5 @@ Now you should be able to edit the code in the Minds folders and see the changes
 Again, if you have any problems, just let us know! :)
 
 Last thing you should be aware of - sometimes using an Ad Blocker in the browser causes Minds to not load correctly. So if you are getting weird UI issues just temporarily disable any ad blockers while you develop.
+
+Next up try building something by following the [[create|create]] page!
