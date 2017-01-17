@@ -44,7 +44,7 @@ You should now have an `engine` and `front` sub folder.
 
 Please note that it is important to delete engine/settings.php, you can do this by running `rm engine/settings.php` from the current directory (the Minds folder). Be careful about using the `rm` command though.
 
-Before we run vagrant, lets check on something. Do you have less than 8GB of RAM on your machine (ignore the rest of this paragraph if you have 8GB or more)? If so, you'll want to first update the `Vagrantfile` (open it in your favorite code editor). Depending upon your operating system, look for a line like this `mem = `sysctl -n hw.memsize`.to_i / 1024 / 1024 / 4` and change the last number from 4 to 2. This will now use half of your systems memory. Without enough memory Cassandra, the database, won't work.
+Before we run vagrant, lets check on something. Do you have less than 8GB of RAM on your machine (ignore the rest of this paragraph if you have 8GB or more)? If so, you'll want to first update the `Vagrantfile` (open it in your favorite code editor). Depending upon your operating system, look for a line like this `mem = ``sysctl -n hw.memsize``.to_i / 1024 / 1024 / 4` and change the last number from 4 to 2. This will now use half of your systems memory. Without enough memory Cassandra, the database, won't work.
 
 One last note, is you may need a patch to engine/Core/Data/Cassandra/Prepared/System.php and engine/Core/Provisioned/Provisioners/CassandraProvisioner.php, however both of these should already be in the latest code by now. If something doesn't work, let us know.
 
