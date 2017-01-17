@@ -9,6 +9,9 @@ This is a friendly guide on everything you need to know to get Minds installed o
 1. First off, install Vagrant here: https://www.vagrantup.com/downloads.html
 2. Second, install VirtualBox from here: https://www.virtualbox.org/wiki/Downloads
 
+Ubuntu Server Installation Instructions:
+1) apt-get vagrant virtualbox nfs-common nfs-kernel-server
+
 VirtualBox lets you emulate the server environment of Minds and Vagrant makes it easy for developers to run VirtualBox and make sure it is configured for Minds.
 
 Then update `/etc/hosts` on Linux or Mac and on Windows `%SystemRoot%\system32\drivers\etc\hosts` by adding
