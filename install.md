@@ -10,7 +10,8 @@ This is a friendly guide on everything you need to know to get Minds installed o
 2. Second, install VirtualBox from here: https://www.virtualbox.org/wiki/Downloads
 
 Ubuntu Server Installation Instructions:
-1) apt-get vagrant virtualbox nfs-common nfs-kernel-server
+
+1. apt-get vagrant virtualbox nfs-common nfs-kernel-server
 
 VirtualBox lets you emulate the server environment of Minds and Vagrant makes it easy for developers to run VirtualBox and make sure it is configured for Minds.
 
