@@ -6,12 +6,15 @@ This is a friendly guide on everything you need to know to get Minds installed o
 
 **Having a problem? Don't worry!** We got you covered.
 
-1. First off, install Vagrant here: https://www.vagrantup.com/downloads.html
-2. Second, install VirtualBox from here: https://www.virtualbox.org/wiki/Downloads
+1. Install Vagrant here: https://www.vagrantup.com/downloads.html
+2. Install VirtualBox from here: https://www.virtualbox.org/wiki/Downloads
+3. Install NodeJS https://nodejs.org/en/download/
+4. Globally install gulp using the following command: `npm install -g gulp`
 
 Ubuntu Server Installation Instructions:
 
-1. apt-get vagrant virtualbox nfs-common nfs-kernel-server
+1. apt-get vagrant virtualbox nfs-common nfs-kernel-server nodejs
+2. Install gulp: `npm install -g gulp`
 
 VirtualBox lets you emulate the server environment of Minds and Vagrant makes it easy for developers to run VirtualBox and make sure it is configured for Minds.
 
@@ -62,8 +65,6 @@ If dev.minds.io won't load, then wait a minute and try again. If it still doesn'
 `npm install`
 `gulp build`
 `gulp build.index`
-
-(Note that this assumes you already have NodeJS on your system. You can get it here: https://nodejs.org/en/download/ . You may need to install gulp globally by doing `npm install --global gulp-cli` or `npm install --global gulp`)
 
 After this, Vagrant should still be running so just try reloading your browser. However, if Vagrant has stopped running just run this command (in the root Minds directory, not a sub folder) `vagrant up` again. It should be faster now.
 
